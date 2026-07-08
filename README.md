@@ -1,4 +1,4 @@
-# CivicMind AI (PrajaPulse-AI)
+# PrajaPulse-AI
 ### AI-Powered Constituency Intelligence & Decision Support Platform
 
 CivicMind AI is a full-stack, state-of-the-art decision-support platform that transforms scattered citizen feedback into actionable constituency development recommendations. Built for Members of Parliament (MPs) and local district administrators, it centralizes community feedback, uses Generative AI to parse issues and group duplicates, ranks priorities, and optimizes developmental budget allocation.
