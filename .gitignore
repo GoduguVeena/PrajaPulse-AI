@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Local env files
+.env
+.env.local
+.env.*.local
+**/.env
+**/.env.local
+
+# Builds
+dist/
+**/dist/
+
+# Local databases
+backend/src/data/local_db.json
+
+# Logs and system files
+*.log
+.DS_Store
+.vscode/
+.idea/
